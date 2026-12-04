@@ -7,6 +7,7 @@ Optional Features
    baremetal
    caas
    dns
+   Dynamic Routing <dynamic-routing>
    images-sync
    instance-recovery
    ldap
