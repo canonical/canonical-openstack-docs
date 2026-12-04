@@ -13,6 +13,7 @@ Index
    baremetal-nodes
    design-considerations
    deployment-manifest
+   dynamic-routing
    network-traffic-isolation-with-maas
    service-endpoint-encryption
    technical-motives
