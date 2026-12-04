@@ -8,5 +8,8 @@ manifest file will all its supported keys.
    For a conceptual overview of manifests, see the :doc:`Deployment manifest
    </explanation/deployment-manifest>` page.
 
+See :doc:`dynamic-routing` for the placement fields and attachment options
+under ``features.dynamic-routing.config``.
+
 .. literalinclude:: /reference/_include/manifest-file-reference.yaml
    :language: yaml
