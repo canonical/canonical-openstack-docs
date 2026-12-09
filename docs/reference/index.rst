@@ -14,6 +14,7 @@ Index
    interactive-configuration-prompts
    known-limitations
    manifest-file-reference
+   dynamic-routing
    network-debugging
    proxy-acl-access
    release-cycle-and-supported-versions
