@@ -131,6 +131,7 @@ VFs
 VMs
 VMDK
 VMware
+VRFs
 VXLAN
 VLAN
 VLANs
@@ -283,6 +284,7 @@ unroutable
 unschedulable
 untagged
 unallocated
+uplink
 url
 uri
 userspace
