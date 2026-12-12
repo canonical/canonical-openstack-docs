@@ -6,8 +6,10 @@ core:
     bootstrap:
       management_cidr: 192.168.123.0/24
 
-    k8s-addons:
-      loadbalancer: 192.168.123.81-192.168.123.90
+    endpoints:
+      pools:
+        shared:
+          addresses: 192.168.123.81-192.168.123.90
 
     microceph_config:
       sunbeam-1.localdomain:

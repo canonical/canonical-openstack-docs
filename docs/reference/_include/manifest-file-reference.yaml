@@ -196,10 +196,6 @@ core:
     # Example:
     # region: RegionOne
 
-    k8s-addons:
-      # Load balancer ranges
-      loadbalancer: <cidr>,<cidr>,...
-
     user:
       # Populate OpenStack cloud with demo user, default images, flavors etc
       run_demo_setup: [ true,false ]
@@ -276,25 +272,31 @@ core:
       # sunbeam-3.localdomain:
       #   osd_devices: /dev/vdc,/dev/vdd
     endpoints:
-      # Ips must be part of management_cidr defined above
+      pools:
+        shared:
+          # Address pool for OpenStack API load balancers in Manual deployments.
+          # The deprecated k8s-addons.loadbalancer key is still accepted.
+          addresses: <cidr>,<cidr>,...
+      # Use address for ingress endpoints. The deprecated ip key is still accepted.
+      # IP addresses must be part of management_cidr defined above
       # or public/internal spaces in MAAS deployments
       ingress-internal: # optional
-        ip: <ip> # optional
+        address: <ip> # optional
         hostname: <domain> # optional
       ingress-public: # optional
-        ip: <ip> # optional
+        address: <ip> # optional
         hostname: <domain> # optional
       ingress-rgw: # optional
-        ip: <ip> # optional
+        address: <ip> # optional
         hostname: <domain> # optional
       # Examples:
       # ingress-internal:
       #   hostname: internal.openstack.example.com
       # ingress-public:
-      #   ip: 192.168.29.27
+      #   address: 192.168.29.27
       #   hostname: public.openstack.example.com
       # ingress-rgw:
-      #   ip: 192.168.29.28
+      #   address: 192.168.29.28
     # Openstack Dashboard Customization
     horizon:
       resources:
